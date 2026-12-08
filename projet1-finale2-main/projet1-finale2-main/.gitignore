@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+__MACOSX/
+.DS_Store
+results/*history.csv
+results/*.csv.gz
+results/quick/
+**/*history.csv
+**/*history.csv.gz

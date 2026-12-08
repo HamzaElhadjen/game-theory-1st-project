@@ -1,0 +1,9 @@
+problem,comparison,n_pairs,wilcoxon_statistic,p_raw,median_paired_difference_game_minus_reference,p_holm,significant_holm_alpha_0_05
+berlin52,game_vs_fixed,30,208.0,0.6143051998768987,-96.0,1.0,0
+berlin52,game_vs_roulette,30,230.0,0.9676735773682594,29.5,1.0,0
+rastrigin,game_vs_fixed,30,204.0,0.5698575973510742,-0.00039550699951007573,1.0,0
+rastrigin,game_vs_roulette,30,199.0,0.5027610473334789,-0.002005909225339053,1.0,0
+rosenbrock,game_vs_fixed,30,177.0,0.2621222734451294,0.06863800724543623,1.0,0
+rosenbrock,game_vs_roulette,30,213.0,0.7000329215079546,-0.013207052258438878,1.0,0
+tsp20,game_vs_fixed,30,112.5,0.1793723179556722,0.0,1.0,0
+tsp20,game_vs_roulette,30,0.0,1.0,0.0,1.0,0

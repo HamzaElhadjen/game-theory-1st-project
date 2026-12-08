@@ -1,0 +1,5 @@
+problem,comparison,n_pairs,wilcoxon_statistic,p_raw,median_paired_difference_game_minus_legacy,p_holm,significant_holm_alpha_0_05
+berlin52,game_vs_game_legacy,30,92.0,0.0029870010912418365,-596.0,0.011948004364967346,1
+rastrigin,game_vs_game_legacy,30,136.0,0.047259049490094185,-1.7384277355045654,0.14177714847028255,0
+rosenbrock,game_vs_game_legacy,30,150.0,0.09194962680339813,-0.19389811161601322,0.18389925360679626,0
+tsp20,game_vs_game_legacy,30,220.0,0.8078304156661034,6.776616011340053,0.8078304156661034,0

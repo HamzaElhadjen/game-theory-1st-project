@@ -1,0 +1,269 @@
+{
+  "protocol": {
+    "train_instances": [
+      "schwefel10",
+      "sphere20",
+      "tsp30",
+      "tsp40"
+    ],
+    "train_seeds": [
+      5001,
+      5002,
+      5003,
+      5004,
+      5005,
+      5006,
+      5007,
+      5008,
+      5009,
+      5010
+    ],
+    "ranking": "mean rank of per-instance median best fitness; common population, update interval, and floor for selector comparisons",
+    "test_seeds": [
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009,
+      1010,
+      1011,
+      1012,
+      1013,
+      1014,
+      1015,
+      1016,
+      1017,
+      1018,
+      1019,
+      1020,
+      1021,
+      1022,
+      1023,
+      1024,
+      1025,
+      1026,
+      1027,
+      1028,
+      1029,
+      1030
+    ]
+  },
+  "families": {
+    "continuous": {
+      "fixed": {
+        "K": 5,
+        "credit": "best_parent",
+        "eta": 0.35,
+        "mu": 0.2,
+        "operator_pool": "full",
+        "population": 10,
+        "rho": 0.25,
+        "update_every": 10,
+        "mean_tuning_rank": 1.5,
+        "joint_tuning_rank": 0.07455893393393394
+      },
+      "roulette": {
+        "K": 5,
+        "credit": "best_parent",
+        "eta": 0.35,
+        "mu": 0.2,
+        "operator_pool": "full",
+        "population": 10,
+        "rho": 0.25,
+        "update_every": 10,
+        "mean_tuning_rank": 2.5,
+        "joint_tuning_rank": 0.07455893393393394
+      },
+      "game": {
+        "K": 5,
+        "credit": "best_parent",
+        "eta": 5.0,
+        "mu": 0.2,
+        "operator_pool": "full",
+        "population": 10,
+        "rho": 0.25,
+        "update_every": 10,
+        "mean_tuning_rank": 4.0,
+        "joint_tuning_rank": 0.07455893393393394
+      },
+      "single:0": {
+        "K": 5,
+        "credit": "best_parent",
+        "eta": 0.35,
+        "mu": 0.1,
+        "operator_pool": "full",
+        "population": 10,
+        "rho": 0.25,
+        "update_every": 10,
+        "mean_tuning_rank": 10.5
+      },
+      "single:1": {
+        "K": 5,
+        "credit": "best_parent",
+        "eta": 0.35,
+        "mu": 0.1,
+        "operator_pool": "full",
+        "population": 10,
+        "rho": 0.25,
+        "update_every": 10,
+        "mean_tuning_rank": 8.0
+      },
+      "single:2": {
+        "K": 5,
+        "credit": "best_parent",
+        "eta": 0.35,
+        "mu": 0.1,
+        "operator_pool": "full",
+        "population": 10,
+        "rho": 0.25,
+        "update_every": 10,
+        "mean_tuning_rank": 8.0
+      },
+      "single:3": {
+        "K": 5,
+        "credit": "best_parent",
+        "eta": 0.35,
+        "mu": 0.1,
+        "operator_pool": "full",
+        "population": 10,
+        "rho": 0.25,
+        "update_every": 10,
+        "mean_tuning_rank": 6.5
+      },
+      "single:4": {
+        "K": 5,
+        "credit": "best_parent",
+        "eta": 0.35,
+        "mu": 0.1,
+        "operator_pool": "full",
+        "population": 10,
+        "rho": 0.25,
+        "update_every": 10,
+        "mean_tuning_rank": 8.0
+      },
+      "single_best": {
+        "K": 5,
+        "credit": "best_parent",
+        "eta": 0.35,
+        "mu": 0.1,
+        "operator_pool": "full",
+        "population": 10,
+        "rho": 0.25,
+        "update_every": 10,
+        "mean_tuning_rank": 6.5,
+        "method": "single:3",
+        "operator_k": 3
+      }
+    },
+    "tsp": {
+      "fixed": {
+        "K": 5,
+        "credit": "best_parent",
+        "eta": 0.35,
+        "mu": 0.1,
+        "operator_pool": "full",
+        "population": 10,
+        "rho": 0.25,
+        "update_every": 5,
+        "mean_tuning_rank": 1.0,
+        "joint_tuning_rank": 0.009712837837837838
+      },
+      "roulette": {
+        "K": 5,
+        "credit": "best_parent",
+        "eta": 0.35,
+        "mu": 0.1,
+        "operator_pool": "full",
+        "population": 10,
+        "rho": 0.25,
+        "update_every": 5,
+        "mean_tuning_rank": 1.5,
+        "joint_tuning_rank": 0.009712837837837838
+      },
+      "game": {
+        "K": 5,
+        "credit": "best_parent",
+        "eta": 0.35,
+        "mu": 0.1,
+        "operator_pool": "full",
+        "population": 10,
+        "rho": 0.5,
+        "update_every": 5,
+        "mean_tuning_rank": 5.0,
+        "joint_tuning_rank": 0.009712837837837838
+      },
+      "single:0": {
+        "K": 5,
+        "credit": "best_parent",
+        "eta": 0.35,
+        "mu": 0.1,
+        "operator_pool": "full",
+        "population": 10,
+        "rho": 0.25,
+        "update_every": 5,
+        "mean_tuning_rank": 8.0
+      },
+      "single:1": {
+        "K": 5,
+        "credit": "best_parent",
+        "eta": 0.35,
+        "mu": 0.1,
+        "operator_pool": "full",
+        "population": 10,
+        "rho": 0.25,
+        "update_every": 5,
+        "mean_tuning_rank": 3.0
+      },
+      "single:2": {
+        "K": 5,
+        "credit": "best_parent",
+        "eta": 0.35,
+        "mu": 0.1,
+        "operator_pool": "full",
+        "population": 10,
+        "rho": 0.25,
+        "update_every": 5,
+        "mean_tuning_rank": 3.0
+      },
+      "single:3": {
+        "K": 5,
+        "credit": "best_parent",
+        "eta": 0.35,
+        "mu": 0.1,
+        "operator_pool": "full",
+        "population": 10,
+        "rho": 0.25,
+        "update_every": 5,
+        "mean_tuning_rank": 10.0
+      },
+      "single:4": {
+        "K": 5,
+        "credit": "best_parent",
+        "eta": 0.35,
+        "mu": 0.1,
+        "operator_pool": "full",
+        "population": 10,
+        "rho": 0.25,
+        "update_every": 5,
+        "mean_tuning_rank": 3.0
+      },
+      "single_best": {
+        "K": 5,
+        "credit": "best_parent",
+        "eta": 0.35,
+        "mu": 0.1,
+        "operator_pool": "full",
+        "population": 10,
+        "rho": 0.25,
+        "update_every": 5,
+        "mean_tuning_rank": 2.5,
+        "method": "single:2",
+        "operator_k": 2
+      }
+    }
+  }
+}
